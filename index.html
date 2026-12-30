@@ -3,22 +3,22 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="TextPass und QuellPass von Olaf Wulf: Texte durch Fragen verstehen, Sprache und Aufbau gestalten, Aussagen an Originalquellen prüfen.">
+    <meta name="description" content="TextPass, QuellPass und Cross-Checking von Olaf Wulf: Texte durch Fragen gestalten, Aussagen an Originalquellen prüfen und KI-Entwürfe unabhängig gegenprüfen.">
     <meta name="author" content="Olaf Wulf">
-    <title>TextPass &amp; QuellPass — Olaf Wulf</title>
+    <title>TextPass, QuellPass &amp; Cross-Checking — Olaf Wulf</title>
     <link rel="canonical" href="https://olwulf-commits.github.io/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_DE">
     <meta property="og:site_name" content="Olaf Wulf">
-    <meta property="og:title" content="TextPass &amp; QuellPass — Olaf Wulf">
-    <meta property="og:description" content="TextPass und QuellPass von Olaf Wulf: Texte durch Fragen verstehen, Sprache und Aufbau gestalten, Aussagen an Originalquellen prüfen.">
+    <meta property="og:title" content="TextPass, QuellPass &amp; Cross-Checking — Olaf Wulf">
+    <meta property="og:description" content="TextPass, QuellPass und Cross-Checking von Olaf Wulf: Texte durch Fragen gestalten, Aussagen an Originalquellen prüfen und KI-Entwürfe unabhängig gegenprüfen.">
     <meta property="og:url" content="https://olwulf-commits.github.io/">
     <meta property="og:image" content="https://olwulf-commits.github.io/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="TextPass und QuellPass – Olaf Wulf">
+    <meta property="og:image:alt" content="TextPass, QuellPass und Cross-Checking – Olaf Wulf">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://olwulf-commits.github.io/#person", "name": "Olaf Wulf", "url": "https://olwulf-commits.github.io/", "sameAs": ["https://github.com/olwulf-commits"]}, {"@type": "SoftwareApplication", "name": "QuellPass", "applicationCategory": "DeveloperApplication", "url": "https://github.com/olwulf-commits/quellpass", "author": {"@id": "https://olwulf-commits.github.io/#person"}, "isAccessibleForFree": true, "inLanguage": "de"}, {"@type": "SoftwareApplication", "name": "TextPass", "applicationCategory": "DeveloperApplication", "url": "https://github.com/olwulf-commits/textpass", "author": {"@id": "https://olwulf-commits.github.io/#person"}, "isAccessibleForFree": true, "inLanguage": "de"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://olwulf-commits.github.io/#person", "name": "Olaf Wulf", "url": "https://olwulf-commits.github.io/", "sameAs": ["https://github.com/olwulf-commits", "https://meine-kaffeewelt.de"]}, {"@type": "SoftwareApplication", "name": "QuellPass", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://github.com/olwulf-commits/quellpass", "author": {"@id": "https://olwulf-commits.github.io/#person"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "de"}, {"@type": "SoftwareApplication", "name": "TextPass", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://github.com/olwulf-commits/textpass", "author": {"@id": "https://olwulf-commits.github.io/#person"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "de"}, {"@type": "SoftwareApplication", "name": "Cross-Checking", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "url": "https://github.com/olwulf-commits/cross-checking", "author": {"@id": "https://olwulf-commits.github.io/#person"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": ["de", "en"]}]}</script>
     <style>
       :root {
         color-scheme: light;
@@ -40,11 +40,12 @@
       }
       a { color: #155c42; text-underline-offset: .2em; }
       a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-      .wrap { width: min(100% - 2.5rem, 960px); margin-inline: auto; }
+      .wrap { width: min(100% - 2.5rem, 1080px); margin-inline: auto; }
       header { border-bottom: 1px solid var(--line); }
-      .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.1rem; }
+      .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .6rem; }
       .brand { font-weight: 700; letter-spacing: -.02em; text-decoration: none; color: var(--ink); }
-      nav { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; font-size: .9rem; }
+      nav { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; font-size: .9rem; }
+      .nav a, .foot a { display: inline-flex; align-items: center; min-height: 44px; }
       .hero { padding-block: clamp(4rem, 9vw, 7rem) 4rem; }
       .eyebrow { margin: 0 0 1rem; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
       h1, h2, h3 { line-height: 1.15; letter-spacing: -.035em; }
@@ -52,7 +53,7 @@
       .lead { margin: 1.6rem 0 0; font-size: clamp(1.1rem, 2.4vw, 1.35rem); color: var(--muted); }
       section { padding-block: 2.8rem; }
       h2 { margin: 0 0 1.5rem; font-size: clamp(1.7rem, 4vw, 2.3rem); }
-      .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+      .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
       .card { min-height: 260px; padding: clamp(1.4rem, 3vw, 2rem); background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
       .card .step { color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
       h3 { margin: .9rem 0; font-size: 1.75rem; }
@@ -73,21 +74,18 @@
       .comparison-links .coffee { --label-bg: rgb(166 91 35 / 9%); --label-border: rgb(166 91 35 / 28%); --label-ink: #934d1e; }
       footer { margin-top: 2rem; border-top: 1px solid var(--line); }
       .foot { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 1.8rem; color: var(--muted); font-size: .88rem; }
-      @media (max-width: 640px) {
-        .nav { align-items: flex-start; flex-direction: column; }
+      @media (max-width: 860px) {
         .grid { grid-template-columns: 1fr; }
         .card { min-height: 0; }
       }
+      @media (max-width: 640px) {
+        .nav { align-items: flex-start; flex-direction: column; }
+      }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
-  <link rel="stylesheet" href="analytics-consent.css"><script src="analytics-consent.js" defer></script></head>
+    <script defer src="https://analyse.quellpass.eu/cd.js" data-site-key="d2f23bbd33cda06b2cdf413b"></script>
+  </head>
   <body>
-<section id="analytics-choice" aria-labelledby="analytics-choice-title" hidden>
-<h2 id="analytics-choice-title">Freiwillige Webanalyse</h2>
-<p>Mit Ihrer Zustimmung erfassen wir Seitenaufrufe, technische Geräteangaben und Ladezeiten mit unserer Swetrix-Instanz. Erst dann wird das Skript von swetrix.org geladen. Ohne Zustimmung bleibt die Webanalyse aus. Sie können Ihre Auswahl jederzeit im <a href="datenschutz.html#analytics-choice">Datenschutz</a> ändern.</p>
-<p id="analytics-status" aria-live="polite"></p>
-<div class="qp-actions"><button type="button" data-analytics-choice="denied">Ablehnen</button><button type="button" data-analytics-choice="granted">Akzeptieren</button></div>
-</section>
 
     <header>
       <div class="wrap nav">
@@ -106,14 +104,14 @@
 
     <main id="start">
       <div class="wrap hero">
-        <p class="eyebrow">TextPass &amp; QuellPass</p>
+        <p class="eyebrow">TextPass, QuellPass &amp; Cross-Checking — KI-Texte gestalten und prüfen</p>
         <h1>Ein bisschen mehr Qualität täte uns allen gut.</h1>
-        <p class="lead">Schlechte Suchergebnisse und Falschmeldungen kennt wohl jeder. Ich arbeite selbst mit KI-Systemen und generiere damit auch meine Texte. Dabei möchte ich meinem eigenen Qualitätsanspruch gerecht werden. Deshalb nutze ich QuellPass und TextPass selbst: um prüfbare Aussagen an Quellen abzugleichen und Sprache und Aufbau meiner Texte zu verbessern.</p>
+        <p class="lead">Schlechte Suchergebnisse und Falschmeldungen kennt wohl jeder. Ich arbeite selbst mit KI-Systemen und generiere damit auch meine Texte. Dabei möchte ich meinem eigenen Qualitätsanspruch gerecht werden. Deshalb nutze ich QuellPass, TextPass und Cross-Checking selbst: um Aussagen an Quellen abzugleichen, Sprache und Aufbau zu verbessern und fertige Entwürfe unabhängig gegenprüfen zu lassen.</p>
         <p class="lead">Mir geht es nicht darum, KI-Texte als menschlich geschrieben erscheinen zu lassen. Ich möchte sie ansprechender gestalten und angenehmer lesbar machen – ohne dass ihre Aussagen, ihre Eigenart oder ihr Bedeutungsspielraum dabei verloren gehen.</p>
       </div>
 
       <section id="projekte" class="wrap" aria-labelledby="projekte-titel">
-        <h2 id="projekte-titel">Texte verstehen. Aussagen prüfen.</h2>
+        <h2 id="projekte-titel">Texte gestalten. Aussagen und Entwürfe prüfen.</h2>
         <div class="grid">
           <article class="card">
             <span class="step">Aussagen und Quellen</span>
@@ -131,6 +129,15 @@
             <p>Beim Überarbeiten dürfen Sätze verbunden, Absätze aufgeteilt und Gedanken anders angeordnet werden. Erhalten bleiben müssen die Aussagen, ihre Beziehungen und ihr Spielraum. Eigene Fakten, Beispiele oder Empfehlungen gehören nicht in einen reinen Überarbeitungsauftrag.</p>
             <p>Zwei vollständige Durchläufe sind vorgesehen: erst die Gestaltung, dann der Abgleich mit dem ganzen Ausgangstext. TextPass kann auch ausdrücklich beauftragte Neuentwürfe begleiten. Dort dürfen Gedanken entwickelt werden; ihre spätere Sachprüfung bleibt eine eigene Aufgabe.</p>
             <p><a href="https://github.com/olwulf-commits/textpass">TextPass-Repository auf GitHub</a></p>
+          </article>
+          <article class="card">
+            <span class="step">Gegenprüfung in Spuren</span>
+            <h3>Cross-Checking</h3>
+            <p>Ein KI-Entwurf liest sich oft schlüssig, auch wenn eine Zahl verrutscht, ein Randfall fehlt oder ein Test zu wenig prüft. Cross-Checking verteilt die Kontrolle auf unabhängige Prüfer: wahlweise in zwei sparsamen Spuren für alltägliche Aufgaben oder in vier Spuren mit Blick auf Technik, Bedienbarkeit, Auffindbarkeit und kritische Rückfragen.</p>
+            <p>Eine getrennte Spur stellt dabei nur offene Fragen und Gegenfragen, ohne sie selbst zu beantworten. Erst im nächsten Schritt wird jede Frage direkt am Original abgeglichen. Hinweise außerhalb der eigentlichen Aufgabe bleiben getrennt als Nebenbefunde sichtbar und lassen sich in einem eigenen Nebenplan festhalten.</p>
+            <p>Cross-Checking überarbeitet keine Texte selbst und ersetzt nicht das eigene Mitdenken. Die Prüfer lesen nur mit; Produktivdateien bleiben unangetastet. Im Repository liegen fertige Plugins für Google Antigravity; das zugrunde liegende Prüfprinzip lässt sich auf andere KI-Werkzeuge übertragen.</p>
+            <p><a href="https://github.com/olwulf-commits/cross-checking">Cross-Checking-Repository auf GitHub</a></p>
+            <p><a href="https://github.com/olwulf-commits/cross-checking/blob/main/README.de.md">Deutsche Anleitung zu beiden Prüf-Plugins</a></p>
           </article>
         </div>
       </section>
@@ -163,13 +170,13 @@
         <p class="note">Diese Fragen gehören für mich zusammen. Ein Satz am Anfang kann einen ganzen Text rahmen. Derselbe Satz am Ende kann wie ein Urteil wirken. Deshalb reicht es nicht, einzelne Wörter auszutauschen und anschließend festzustellen, dass noch alle Aussagen vorhanden sind. Auch ihr Verhältnis zueinander zählt: Was trägt den Gedanken, was schränkt ihn ein, was bleibt bewusst offen?</p>
         <p class="note">Beim Lesen kommen Vorstellungen und Erinnerungen hinzu. Das Notizbuch kann an Papier, Handschrift oder einen vertrauten Geruch denken lassen, ohne all das ausdrücklich zu beschreiben. Solche Assoziationen helfen, eine mögliche Wirkung zu verstehen. Sie sind aber nicht automatisch Aussagen des Autors und dürfen ihm beim Überarbeiten nicht untergeschoben werden.</p>
         <p class="note">Auch ungenaue Sprache hat ihren Platz. „Viele“ ist keine Zahl, und eine vorsichtige Formulierung ist nicht schon deshalb mangelhaft. Zuerst möchte ich verstehen, welche Bedeutung der Zusammenhang zulässt. Ob eine prüfbare Behauptung ausreichend belegt ist, wird davon getrennt untersucht.</p>
-        <p class="note">Ich möchte Texte, die man gern liest und deren Aussagen man selbst prüfen kann. Nicht jede Unebenheit muss verschwinden, nicht jeder Gedanke auf eine einzige Lesart festgelegt werden. TextPass soll die Gestaltung unterstützen; QuellPass soll die Belegarbeit nachvollziehbar halten. Beides braucht einen klaren Auftrag und die Bereitschaft, offene Fragen stehen zu lassen.</p>
+        <p class="note">Ich möchte Texte, die man gern liest und deren Aussagen man selbst prüfen kann. Nicht jede Unebenheit muss verschwinden, nicht jeder Gedanke auf eine einzige Lesart festgelegt werden. TextPass soll die Gestaltung unterstützen, QuellPass die Belegarbeit nachvollziehbar halten und Cross-Checking fertige Entwürfe unabhängig gegenprüfen. Alles braucht einen klaren Auftrag und die Bereitschaft, offene Fragen stehen zu lassen.</p>
       </section>
 
       <section id="impressum" class="wrap" aria-labelledby="impressum-titel">
         <h2 id="impressum-titel">Impressum</h2>
         <p class="note">Angaben gemäß § 5 DDG<br>Olaf Wulf<br>Adalbert-Stifter-Straße 12<br>30655 Hannover</p>
-        <p class="note">Kontakt: <a href="mailto:olafwulf@msn.com">olafwulf@msn.com</a></p>
+        <p class="note">Kontakt: hallo (AT) meine-kaffeewelt.de<br>Weitere Website: <a href="https://meine-kaffeewelt.de">Meine Kaffeewelt</a></p>
         <p class="note">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:<br>Olaf Wulf, Adalbert-Stifter-Straße 12, 30655 Hannover</p>
       </section>
     </main>

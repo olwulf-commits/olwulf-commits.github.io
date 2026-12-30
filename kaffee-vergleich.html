@@ -67,30 +67,32 @@
       .comparison-links .notebook { --label-bg: rgb(52 101 137 / 9%); --label-border: rgb(52 101 137 / 25%); --label-ink: #355a73; }
       .comparison-links .pause { --label-bg: rgb(0 151 136 / 8%); --label-border: rgb(0 151 136 / 28%); --label-ink: #007f73; }
       .comparison-links .coffee { --label-bg: rgb(166 91 35 / 9%); --label-border: rgb(166 91 35 / 28%); --label-ink: #934d1e; }
+      .comparison-links .study { --label-bg: rgb(35 112 82 / 8%); --label-border: rgb(35 112 82 / 28%); --label-ink: #155c42; }
       .comparison-links a[aria-current="page"] { border-width: 2px; text-decoration: underline; }
+      .nav a, .foot a { display: inline-flex; align-items: center; min-height: 44px; }
+      .toggle-all { display: inline-flex; align-items: center; min-height: 44px; margin: 0 0 1rem; padding: .4rem .9rem; border: 1px solid var(--line); border-radius: 7px; background: var(--card); color: var(--ink); font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer; }
+      .toggle-all:hover { border-color: var(--accent); }
     </style>
-  <link rel="stylesheet" href="analytics-consent.css"><script src="analytics-consent.js" defer></script></head>
+    <script defer src="https://analyse.quellpass.eu/cd.js" data-site-key="d2f23bbd33cda06b2cdf413b"></script>
+  </head>
   <body>
-<section id="analytics-choice" aria-labelledby="analytics-choice-title" hidden>
-<h2 id="analytics-choice-title">Freiwillige Webanalyse</h2>
-<p>Mit Ihrer Zustimmung erfassen wir Seitenaufrufe, technische Geräteangaben und Ladezeiten mit unserer Swetrix-Instanz. Erst dann wird das Skript von swetrix.org geladen. Ohne Zustimmung bleibt die Webanalyse aus. Sie können Ihre Auswahl jederzeit im <a href="datenschutz.html#analytics-choice">Datenschutz</a> ändern.</p>
-<p id="analytics-status" aria-live="polite"></p>
-<div class="qp-actions"><button type="button" data-analytics-choice="denied">Ablehnen</button><button type="button" data-analytics-choice="granted">Akzeptieren</button></div>
-</section>
 
-    <header><div class="wrap nav"><a class="brand" href="index.html">Olaf Wulf</a><a href="index.html">Zur Startseite</a></div></header>
+    <header><div class="wrap nav"><a class="brand" href="/">Olaf Wulf</a><a href="/">Zur Startseite</a></div></header>
     <main class="wrap">
       <div class="hero">
         <p class="eyebrow">TextPass · Vergleich</p>
-        <h1>Kaffee: Der perfekte Start in den Tag</h1>
+        <h1>Textvergleich Kaffee: Der perfekte Start in den Tag</h1>
         <p class="lead">Ein Ausgangstext und drei Bearbeitungen aus derselben TextPass-Runde. Die Texte stehen ohne Rangfolge nebeneinander. Codex nutzte den TextPass einschließlich Fragennetz. Nach späterer Rückfrage hatte Claude das Fragenraster 4a nicht angewandt; Grok hatte den TextPass nicht angewandt. Diese Angaben stammen aus der nachträglichen Auskunft der beteiligten KI und sind keine unabhängige technische Messung.</p>
       </div>
-      <nav class="comparison-links" aria-label="Weitere Textvergleiche">
+      <nav class="comparison-links" aria-label="Textvergleiche und Fallstudie">
         <a class="rose" href="rose-vergleich.html">Rose vergleichen</a>
         <a class="notebook" href="notizbuch-vergleich.html">Notizbuch vergleichen</a>
         <a class="pause" href="pausen-vergleich.html">Pausentext vergleichen</a>
+        <a class="coffee" href="kaffee-vergleich.html" aria-current="page">Kaffeetext vergleichen</a>
+        <a class="study" href="worklife-fallstudie.html">Work-Life-Fallstudie</a>
       </nav>
       <p class="legend"><mark class="changed">Gelb markiert</mark> sind neue oder umformulierte Stellen. Entfallene Originalstellen stehen aufklappbar unter der jeweiligen Fassung.</p>
+      <button type="button" class="toggle-all" data-toggle-versions>Alle Fassungen aufklappen</button>
       <section class="versions" aria-label="Textfassungen">
         <details class="version" id="fassung-0" open>
           <summary class="version-head"><span class="count">01</span><div><h2>Ausgangstext</h2><p class="meta">Vom Nutzer bereitgestellt; Herkunft nicht dokumentiert.</p></div></summary>
@@ -148,6 +150,7 @@
         </details>
       </section>
     </main>
-    <footer><div class="wrap foot"><span>© 2026 Olaf Wulf</span><a href="index.html#impressum">Impressum und Kontakt</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+    <footer><div class="wrap foot"><span>© 2026 Olaf Wulf</span><a href="/#impressum">Impressum und Kontakt</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+    <script>(function(){var b=document.querySelector('[data-toggle-versions]');if(!b)return;b.addEventListener('click',function(){var d=document.querySelectorAll('details.version'),open=Array.prototype.some.call(d,function(el){return !el.open;});d.forEach(function(el){el.open=open;});b.textContent=open?'Alle Fassungen zuklappen':'Alle Fassungen aufklappen';});})();</script>
   </body>
 </html>

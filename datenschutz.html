@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Datenschutzerklärung der Website von Olaf Wulf zu TextPass und QuellPass: GitHub-Pages-Hosting, Kontakt und Ihre Rechte."><title>Datenschutz — Olaf Wulf</title><link rel="canonical" href="https://olwulf-commits.github.io/datenschutz.html"><meta property="og:type" content="article"><meta property="og:locale" content="de_DE"><meta property="og:site_name" content="Olaf Wulf"><meta property="og:title" content="Datenschutz — Olaf Wulf"><meta property="og:description" content="Datenschutzerklärung der Website von Olaf Wulf zu TextPass und QuellPass: GitHub-Pages-Hosting, Kontakt und Ihre Rechte."><meta property="og:url" content="https://olwulf-commits.github.io/datenschutz.html"><meta property="og:image" content="https://olwulf-commits.github.io/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="TextPass und QuellPass – Olaf Wulf"><meta name="twitter:card" content="summary_large_image"><style>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Datenschutzerklärung der Website von Olaf Wulf zu TextPass, QuellPass und Cross-Checking: GitHub-Pages-Hosting, Webanalyse mit NextDash, Kontakt und Ihre Rechte."><meta name="author" content="Olaf Wulf"><title>Datenschutz — Olaf Wulf</title><link rel="canonical" href="https://olwulf-commits.github.io/datenschutz.html"><meta property="og:type" content="article"><meta property="og:locale" content="de_DE"><meta property="og:site_name" content="Olaf Wulf"><meta property="og:title" content="Datenschutz — Olaf Wulf"><meta property="og:description" content="Datenschutzerklärung der Website von Olaf Wulf zu TextPass, QuellPass und Cross-Checking: GitHub-Pages-Hosting, Webanalyse mit NextDash, Kontakt und Ihre Rechte."><meta property="og:url" content="https://olwulf-commits.github.io/datenschutz.html"><meta property="og:image" content="https://olwulf-commits.github.io/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="TextPass, QuellPass und Cross-Checking – Olaf Wulf"><meta name="twitter:card" content="summary_large_image"><style>
       :root {
         color-scheme: light;
         --ink: #18312b;
@@ -32,59 +32,33 @@
       .lead { margin: 1.6rem 0 0; font-size: clamp(1.1rem, 2.4vw, 1.35rem); color: var(--muted); }
       section { padding-block: 2.8rem; }
       h2 { margin: 0 0 1.5rem; font-size: clamp(1.7rem, 4vw, 2.3rem); }
-      .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-      .card { min-height: 260px; padding: clamp(1.4rem, 3vw, 2rem); background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
-      .card .step { color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-      h3 { margin: .9rem 0; font-size: 1.75rem; }
-      .card p { margin: 0; color: var(--muted); }
-      .card p + p { margin-top: 1rem; }
       .note { color: var(--muted); }
-      .comparison-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1.5rem; }
-      .comparison-links a {
-        display: inline-flex; align-items: center; min-height: 44px; max-width: 100%;
-        padding: .45rem .85rem; border: 1px solid var(--label-border); border-radius: 7px;
-        background: var(--label-bg); color: var(--label-ink); font-weight: 650;
-        text-decoration: none; box-shadow: 0 2px 5px rgb(24 49 43 / 8%);
-      }
-      .comparison-links a:hover { text-decoration: underline; box-shadow: 0 2px 7px rgb(24 49 43 / 15%); }
-      .comparison-links .rose { --label-bg: rgb(139 102 151 / 10%); --label-border: rgb(139 102 151 / 30%); --label-ink: #694783; }
-      .comparison-links .notebook { --label-bg: rgb(52 101 137 / 9%); --label-border: rgb(52 101 137 / 25%); --label-ink: #355a73; }
-      .comparison-links .pause { --label-bg: rgb(0 151 136 / 8%); --label-border: rgb(0 151 136 / 28%); --label-ink: #007f73; }
-      .comparison-links .coffee { --label-bg: rgb(166 91 35 / 9%); --label-border: rgb(166 91 35 / 28%); --label-ink: #934d1e; }
+      .nav a, .foot a { display: inline-flex; align-items: center; min-height: 44px; }
       footer { margin-top: 2rem; border-top: 1px solid var(--line); }
       .foot { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 1.8rem; color: var(--muted); font-size: .88rem; }
       @media (max-width: 640px) {
         .nav { align-items: flex-start; flex-direction: column; }
-        .grid { grid-template-columns: 1fr; }
-        .card { min-height: 0; }
       }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     
 h1 { font-size: clamp(2.5rem, 7vw, 4.6rem); } section { padding-block: 1.6rem; } p { overflow-wrap: anywhere; }
-</style><link rel="stylesheet" href="analytics-consent.css"><script src="analytics-consent.js" defer></script></head><body>
-<section id="analytics-choice" aria-labelledby="analytics-choice-title" hidden>
-<h2 id="analytics-choice-title">Freiwillige Webanalyse</h2>
-<p>Mit Ihrer Zustimmung erfassen wir Seitenaufrufe, technische Geräteangaben und Ladezeiten mit unserer Swetrix-Instanz. Erst dann wird das Skript von swetrix.org geladen. Ohne Zustimmung bleibt die Webanalyse aus. Sie können Ihre Auswahl jederzeit im <a href="datenschutz.html#analytics-choice">Datenschutz</a> ändern.</p>
-<p id="analytics-status" aria-live="polite"></p>
-<div class="qp-actions"><button type="button" data-analytics-choice="denied">Ablehnen</button><button type="button" data-analytics-choice="granted">Akzeptieren</button></div>
-</section>
-<header><div class="wrap nav"><a class="brand" href="index.html">Olaf Wulf</a><nav aria-label="Seitennavigation"><a href="index.html">Startseite</a><a href="index.html#impressum">Impressum</a></nav></div></header>
+</style><script defer src="https://analyse.quellpass.eu/cd.js" data-site-key="d2f23bbd33cda06b2cdf413b"></script></head><body>
+<header><div class="wrap nav"><a class="brand" href="/">Olaf Wulf</a><nav aria-label="Seitennavigation"><a href="/">Startseite</a><a href="/#projekte">Projekte</a><a href="/#impressum">Impressum</a></nav></div></header>
 <main class="wrap">
-<div class="hero"><p class="eyebrow">TextPass &amp; QuellPass</p><h1>Datenschutz</h1><p class="lead">Diese Erklärung gilt für die Website https://olwulf-commits.github.io/ und ihre Textvergleichsseiten.</p><p class="note">Stand: 16. Oktober 2026</p></div>
-<section aria-labelledby="verantwortlicher"><h2 id="verantwortlicher">Verantwortlicher und Kontakt</h2><p>Olaf Wulf<br>Adalbert-Stifter-Straße 12<br>30655 Hannover<br>E-Mail: <a href="mailto:olafwulf@msn.com">olafwulf@msn.com</a></p></section>
+<div class="hero"><p class="eyebrow">TextPass, QuellPass &amp; Cross-Checking</p><h1>Datenschutz</h1><p class="lead">Diese Erklärung gilt für die Website https://olwulf-commits.github.io/ und ihre Textvergleichs- und Fallstudienseiten.</p><p class="note">Stand: 30. Dezember 2026</p></div>
+<section aria-labelledby="verantwortlicher"><h2 id="verantwortlicher">Verantwortlicher und Kontakt</h2><p>Olaf Wulf<br>Adalbert-Stifter-Straße 12<br>30655 Hannover<br>E-Mail: hallo (AT) meine-kaffeewelt.de<br>Weitere Website: <a href="https://meine-kaffeewelt.de">Meine Kaffeewelt</a></p></section>
 <section aria-labelledby="besuch"><h2 id="besuch">Beim Besuch der Website</h2>
-<p>Die Website besteht aus statischen Informationsseiten. Ohne Zustimmung wird keine eigene Webanalyse geladen. Ihre Auswahl zur freiwilligen Webanalyse wird im lokalen Browserspeicher abgelegt. Es sind keine Werbetracker, extern geladenen Schriften, Videos, Karten oder Social-Media-Inhalte eingebunden. Die Website bietet weder ein Kontaktformular noch eine Anmeldung.</p>
+<p>Die Website besteht aus statischen Informationsseiten. Sie setzt keine Cookies und nutzt keinen lokalen Browserspeicher. Abgesehen von dem im folgenden Abschnitt beschriebenen eigenen Analyseskript sind keine Werbetracker, extern geladenen Schriften, Videos, Karten oder Social-Media-Inhalte eingebunden. Die Website bietet weder ein Kontaktformular noch eine Anmeldung.</p>
 <p>Für die Auslieferung wird GitHub Pages verwendet. GitHub protokolliert und speichert Besucher-IP-Adressen zu Sicherheitszwecken, auch ohne Anmeldung bei GitHub. Nach GitHubs allgemeiner Datenschutzerklärung können weitere technische Nutzungsdaten verarbeitet werden, etwa Abrufzeitpunkt, Geräteinformationen und die verweisende Seite.</p>
 <p>Die Bereitstellung und Absicherung dieses Informationsangebots dient einem berechtigten Interesse; Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO. Die technisch erforderliche Übermittlung erfolgt beim Seitenabruf. Ohne sie kann die Website nicht ausgeliefert werden.</p>
 <p>GitHub nennt keine feste Speicherfrist speziell für Pages-Besucher. Die Aufbewahrung richtet sich laut Anbieter nach Verarbeitungszweck und gesetzlichen Pflichten. GitHub verarbeitet Daten auch in den USA und beschreibt Standardvertragsklauseln sowie das EU-US Data Privacy Framework als Grundlagen für internationale Übermittlungen. Informationen zu Verarbeitung, Empfängern, Schutzmechanismen und Aufbewahrung stehen in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubs Datenschutzerklärung</a>; die IP-Protokollierung erläutert die <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub-Pages-Dokumentation</a>.</p>
 <p>Anbieter sind GitHub B.V., Prins Bernhardplein 200, 1097JB Amsterdam, Niederlande, und GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA.</p></section>
-<section aria-labelledby="webanalyse"><h2 id="webanalyse">Freiwillige Webanalyse mit Swetrix</h2>
-<p>Nach Ihrer Zustimmung messen wir die Nutzung dieses Informationsangebots mit unserer selbst betriebenen Swetrix-Instanz unter analyse.quellpass.eu, Projekt „Quellpass GitHub“. Zweck ist die Auswertung von Seitenaufrufen, technischen Geräteangaben und Ladezeiten. Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 Buchst. a DSGVO und, soweit einschlägig, § 25 Abs. 1 TDDDG.</p>
-<p>Erst nach „Akzeptieren“ lädt Ihr Browser das Skript von https://swetrix.org/swetrix.js. Dabei erhält dessen Auslieferungsdienst technisch bedingt Ihre IP-Adresse und Browserangaben; wir unterdrücken den Referrer bei diesem Skriptabruf. Der Skriptanbieter ist Swetrix Ltd.; ergänzende Angaben enthält dessen <a href="https://swetrix.com/privacy">Datenschutzerklärung</a>. Die Messdaten gehen an unsere eigene API https://analyse.quellpass.eu/backend/v1/log. Swetrix verarbeitet dabei technisch auch IP-Adresse und User-Agent zur Unterscheidung von Aufrufen sowie zur Geräte- und Ortszuordnung.</p>
-<p>Übermittelt werden der Seitenpfad ohne Suchparameter, Browsersprache, Zeitzone, gegebenenfalls die Herkunfts-Domain und Leistungswerte. Wir unterdrücken Seitentitel, freie Kampagnenangaben, Suchparameter, benutzerdefinierte Metadaten und Profilkennungen. Wir aktivieren keine Sitzungsaufzeichnungen, Formulareingaben oder eigenen Ereignisse mit persönlichen Angaben.</p>
-<p>Unter dem Schlüssel qp_swetrix_consent_v1 wird ausschließlich „granted“ oder „denied“ lokal gespeichert, bis Sie die Auswahl ändern oder Ihren Browserspeicher löschen. Sie enthält keine Besucherkennung und wird nicht an den Analysedienst gesendet. Ohne Auswahl, nach „Ablehnen“ oder bei aktivem Do Not Track bleibt die Webanalyse aus. Die Website bleibt vollständig nutzbar.</p>
-<p>Sie können Ihre Einwilligung jederzeit hier oben durch „Ablehnen“ für die Zukunft zurücknehmen. Eine bereits laufende Messung wird beendet und die Seite neu geladen. Die Rechtmäßigkeit der Verarbeitung bis zur Rücknahme bleibt unberührt.</p>
-<p>Für dieses neue Analyseprojekt ist derzeit keine automatische Löschfrist eingerichtet. Gespeicherte Messdaten bleiben bis zur manuellen Löschung bestehen. Für Fragen und Löschanliegen können Sie die oben angegebene Kontaktadresse verwenden.</p>
+<section aria-labelledby="webanalyse"><h2 id="webanalyse">Webanalyse mit NextDash</h2>
+<p>Zur statistischen Auswertung dieses Angebots nutzen wir die selbst betriebene NextDash-Instanz unter https://analyse.quellpass.eu. Zweck ist es, Seitenaufrufe, Leseverlauf und technische Ladezeiten zu messen, ohne Besucher über verschiedene Websites hinweg zu verfolgen. Rechtsgrundlage ist das berechtigte Interesse an einer sachlichen Reichweitenmessung und dem technischen Betrieb dieser Website nach Art. 6 Abs. 1 Buchst. f DSGVO.</p>
+<p>Beim Seitenaufruf lädt Ihr Browser das Skript https://analyse.quellpass.eu/cd.js und sendet Messdaten ohne Anmeldeinformationen an https://analyse.quellpass.eu/api/collect. Das Skript setzt keine Cookies und nutzt weder localStorage noch sessionStorage; im Arbeitsspeicher entsteht lediglich eine flüchtige Kennung für die laufende Seitenansicht. Erfasst werden die aufgerufene Seiten-URL, der Seitentitel, die verweisende Seite, Bildschirmgröße, Zeitzone, Verweildauer, Scrolltiefe, technische Lade- und Leistungswerte (Web Vitals), im Seitenkopf hinterlegte Metadaten (etwa der Autor), Klicks auf externe Links samt Ziel-Domain und Ziel-URL (bis 300 Zeichen), Klicks auf Dateidownloads (etwa PDF-Links) sowie bei entsprechenden URL-Parametern Suchbegriffe.</p>
+<p>Zur Unterscheidung von automatisierten Abrufen prüft das Skript allgemeine technische Signale, ob im Browser eine Interaktion stattfand (Bewegung, Klick, Tastendruck oder Scrollen), und löst eine kleine Rechenaufgabe im Browser. Es werden dabei ausdrücklich keine Mausverläufe und keine eingegebenen Texte oder Zeichen aufgezeichnet. Ein vom Browser gesendetes Do-Not-Track-Signal wird derzeit nicht ausgewertet.</p>
+<p>Beim Abruf des Skripts und beim Versand der Messdaten verarbeitet der eigene Server technisch bedingt IP-Adresse und Browserangaben für Auslieferung, Bot-Filterung und statistische Zuordnung. Es erfolgt keine Weitergabe an Werbenetzwerke oder externe Analyseanbieter. Rohdaten werden in NextDash nach 90 Tagen automatisch gelöscht; verdichtete statistische Summen ohne Rohdaten können darüber hinaus bestehen bleiben.</p>
+<p>Die Website bleibt vollständig nutzbar, auch wenn Sie die Ausführung des Skripts im Browser (etwa über einen Skriptblocker oder deaktiviertes JavaScript) unterbinden. Auf Ihr Widerspruchsrecht nach Art. 21 DSGVO wird im Abschnitt „Ihre Rechte“ hingewiesen; einen gesonderten Klick-Schalter auf dieser Seite gibt es derzeit nicht.</p>
 </section>
 <section aria-labelledby="email"><h2 id="email">Wenn Sie per E-Mail Kontakt aufnehmen</h2>
 <p>Bei einer E-Mail werden Ihre Absenderadresse, der Nachrichteninhalt und gegebenenfalls weitere freiwillig mitgeteilte Angaben zur Bearbeitung und Beantwortung Ihres Anliegens verarbeitet. Beteiligt sind die für die Übermittlung und Bereitstellung eingesetzten E-Mail-Anbieter.</p>
@@ -92,9 +66,9 @@ h1 { font-size: clamp(2.5rem, 7vw, 4.6rem); } section { padding-block: 1.6rem; }
 <p>Eine Kontaktaufnahme ist freiwillig. Ohne die für Ihr Anliegen erforderlichen Angaben und eine Rückkontaktmöglichkeit kann es gegebenenfalls nicht beantwortet werden.</p></section>
 <section aria-labelledby="links"><h2 id="links">Verlinkte Angebote und Plugins</h2>
 <p>Die Links zu GitHub und anderen Angeboten sind normale Verweise. Wenn Sie ihnen folgen, verlassen Sie diese Website; die Verarbeitung auf der Zielseite richtet sich nach deren Datenschutzhinweisen.</p>
-<p>TextPass und QuellPass werden auf dieser Website vorgestellt, hier aber nicht ausgeführt. Für ihre Nutzung gelten die gesonderten Hinweise für <a href="https://github.com/olwulf-commits/textpass/blob/main/PRIVACY.md">TextPass</a> und <a href="https://github.com/olwulf-commits/quellpass/blob/main/PRIVACY.md">QuellPass</a> sowie die Datenschutzbedingungen der verwendeten KI-Anwendung.</p></section>
+<p>TextPass, QuellPass und Cross-Checking werden auf dieser Website vorgestellt, hier aber nicht ausgeführt. Für ihre Nutzung gelten die gesonderten Hinweise für <a href="https://github.com/olwulf-commits/textpass/blob/main/PRIVACY.md">TextPass</a>, <a href="https://github.com/olwulf-commits/quellpass/blob/main/PRIVACY.md">QuellPass</a> und das <a href="https://github.com/olwulf-commits/cross-checking">Cross-Checking-Repository</a> sowie die Datenschutzbedingungen der verwendeten KI-Anwendung.</p></section>
 <section aria-labelledby="rechte"><h2 id="rechte">Ihre Rechte</h2>
-<p>Unter den gesetzlichen Voraussetzungen haben Sie Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Soweit eine Verarbeitung auf Ihrer Einwilligung beruht, können Sie diese für die Zukunft widerrufen.</p>
+<p>Unter den gesetzlichen Voraussetzungen haben Sie Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit.</p>
 <p><strong>Bei einer Verarbeitung auf Grundlage berechtigter Interessen können Sie aus Gründen Ihrer besonderen Situation Widerspruch einlegen.</strong></p>
 <p>Für Anliegen zur Verarbeitung durch Olaf Wulf verwenden Sie bitte die oben genannte Kontaktadresse. Für die Verarbeitung durch GitHub nennt der Anbieter <a href="mailto:privacy@github.com">privacy@github.com</a>. Sie können sich außerdem bei einer Datenschutzaufsichtsbehörde beschweren, etwa beim <a href="https://www.lfd.niedersachsen.de/">Landesbeauftragten für den Datenschutz Niedersachsen</a>.</p></section>
-</main><footer><div class="wrap foot"><span>© 2026 Olaf Wulf</span><a href="index.html">Zur Startseite</a><a href="index.html#impressum">Impressum</a></div></footer></body></html>
+</main><footer><div class="wrap foot"><span>© 2026 Olaf Wulf</span><a href="/">Zur Startseite</a><a href="/#impressum">Impressum</a></div></footer></body></html>
